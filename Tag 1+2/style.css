@@ -1,0 +1,21 @@
+body {
+  font-family: system-ui, sans-serif;
+  margin: 24px;
+}
+
+.row {
+  margin: 12px 0;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+button {
+  padding: 6px 10px;
+}
+
+/* Dark Theme */
+body.dark {
+  background: #111;
+  color: #eee;
+}

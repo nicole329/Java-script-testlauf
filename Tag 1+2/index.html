@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Profil – Theme</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+
+  <body>
+    <h1>Profil</h1>
+    <label>Name</label>
+<input id="nameInput" type="text">
+
+<label>Alter</label>
+<input id="ageInput" type="number">
+
+<label>E-Mail</label>
+<input id="emailInput" type="email">
+
+<button id="saveBtn">Speichern</button>
+<button id="deleteBtn">Profil löschen</button>
+
+
+    <div class="row">
+      <span>Aktuelles Theme:</span>
+      <strong id="themeLabel">light</strong>
+      
+    </div>
+    
+
+    <button onclick="setTheme('light')">Light</button>
+<button onclick="setTheme('dark')">Dark</button>
+
+<p>Aktuelles Theme: <span id="currentTheme"></span></p>
+
+    <div class="row">
+      <button id="btnTheme" type="button">Theme wechseln</button>
+      <button id="btnThemeReset" type="button">Theme zurücksetzen</button>
+    </div>
+
+    
+  </body>
+</html>
